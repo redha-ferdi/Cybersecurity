@@ -30,3 +30,8 @@ python -m unittest discover -s tests -v
 Les documents sont des modèles et simulations pédagogiques, non des rapports de mission réels. Botium Toys est une organisation fictive du cursus Google Cybersecurity sur Coursera. Les contenus et scripts ont été préparés avec l'assistance d'une IA et doivent être relus et appropriés avant une présentation professionnelle. Aucun accès à un système tiers, aucune donnée client réelle, aucun secret ni identifiant personnel. Les préconisations ne constituent pas une certification ni une attestation de conformité.
 
 Portfolio : https://redha-ferdi.github.io/ (lien utilisable une fois le site publié).
+
+## Interface de démonstration
+
+[Ouvrir le tableau de bord](dashboard/index.html) en local après téléchargement du dépôt (double-clic sur le fichier HTML). Aucun serveur, compte, dépendance externe ni accès réseau requis. Les indicateurs utilisent les exemples existants ; les résultats ne représentent pas un système réel.
+
