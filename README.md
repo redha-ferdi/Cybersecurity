@@ -22,14 +22,16 @@ Voici le lien opérationnel entre le SIEM, le SOC, les playbooks et la gouvernan
 | 🟢 **05** | **Récupération** | Restaurer les systèmes et vérifier les services | Backup, PRA, supervision |
 | 🟣 **06** | **Post-incident** | Documenter l'incident et améliorer les procédures | RETEX, rapports, KPI |
 
-## Différence entre les composants
+## Rôle/Différence des composants de cybersécurité
 
-SIEM	: Collecter, corréler, détecter et alerter
-SOC	: Qualifier, investiguer et traiter
-Playbook	: Standardiser la réponse opérationnelle
-SOAR	: Orchestrer et automatiser les actions de réponse
-RSSI	: Piloter les risques, les décisions et la gouvernance
-RETEX	: Améliorer continuellement les dispositifs
+| Composant | Rôle opérationnel | Finalité |
+|---|---|---|
+| 🔵 **SIEM** | Collecter, corréler, détecter et alerter | Détection |
+| 🛡️ **SOC** | Qualifier, investiguer et traiter | Surveillance et défense |
+| 📋 **Playbook** | Standardiser la réponse opérationnelle | Gestion des incidents |
+| ⚙️ **SOAR** | Orchestrer et automatiser les actions | Efficacité opérationnelle |
+| 👤 **RSSI** | Piloter les risques et les décisions | Gouvernance |
+| 🔄 **RETEX** | Améliorer continuellement les dispositifs | Maturité cyber |
 
 **pinkred Security & SOC Lab — Redha Ferdi**
 
