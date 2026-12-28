@@ -1,4 +1,6 @@
-# Inventaire complet — pinkred V2.1
+# Inventaire — pinkred · Redha Ferdi
+
+Arborescence de la base connue avec cette mise à jour ; les fichiers personnalisés locaux peuvent s’y ajouter.
 
 ```text
 Cybersecurity/
@@ -353,6 +355,8 @@ Cybersecurity/
 │   ├── README.md
 │   ├── SIEM-Comparison.md
 │   └── SIEM-Security-Controls.md
+├── 16-pinkred-Purple-Team-Reference/
+│   └── README.md
 ├── assets/
 │   └── pinkred.webp
 ├── docs/
@@ -369,5 +373,3 @@ Cybersecurity/
 ├── TREE.md
 └── UPDATE-V2.1.md
 ```
-
-Redha Ferdi · Brand: pinkred

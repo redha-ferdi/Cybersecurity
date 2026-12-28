@@ -1,12 +1,18 @@
-# pinkred Security & SOC Lab — Cybersecurity V2.1
+# pinkred Cybersecurity — Governance, Architecture & Reference Controls V2.2
 
 ![Emblème pinkred](assets/pinkred.webp)
 
 **Redha Ferdi · Infrastructure IT · Cybersecurity · SOC · Governance**
 
-Laboratoire de sécurité défensif et reproductible sur des données synthétiques. Les travaux V1 sont migrés et conservés. Les exemples éditeurs ne constituent pas des installations effectives.
+Référentiel de sécurité et démonstrateur défensif reproductible sur données synthétiques. Les travaux V1 sont migrés et conservés. Les exemples éditeurs ne constituent pas des installations effectives.
 
-## Explorer les 15 domaines
+## Périmètre et écosystème pinkred
+
+Ce dépôt est la **source de référence** : gouvernance, audit, risques, architectures SIEM, règles PR et playbooks PB. Le simulateur PR et son dashboard servent de démonstrateurs de référence. Les investigations opérationnelles et les exercices coordonnés résident dans [Cybersecurity-Lab](https://github.com/redha-ferdi/Cybersecurity-Lab) ; les tests HTTP isolés dans [Pentest-Lab](https://github.com/redha-ferdi/Pentest-Lab).
+
+[Contrat Purple Team et liens vers les 12 exercices](16-pinkred-Purple-Team-Reference/README.md). Aucun scénario d'attaque ni outil offensif supplémentaire n'est installé ici.
+
+## Explorer les 15 domaines de référence
 
 | Projet | Contenu |
 |---|---|
@@ -67,8 +73,8 @@ Ouvrir le fichier [dashboard.html](13-pinkred-SOC-Dashboard/dashboard.html) dans
 
 Les sept signaux simples sont préclassés dans le scénario. La corrélation des échecs est effectuée sur une fenêtre fixe UTC de 5 min ; les produits utilisant une fenêtre glissante peuvent différer. Les requêtes éditeurs, le mapping UDM et les fragments XML sont des exemples non exécutés nativement ; la validation locale porte sur le moteur, la structure des exemples et la génération HTML.
 
-## Validation locale
-34 tests Python réussis (moteur, données, structures de règles, rendu HTML, outils V1). Test JavaScript de contrat DOM : filtres, preuves et export ; il utilise un DOM simulé, pas un vrai navigateur. Le workflow GitHub Actions est fourni mais n’a pas encore été exécuté sur GitHub.
+## Validation locale de la base V2.1
+34 tests Python réussis (moteur, données, structures de règles, rendu HTML, outils V1). Test JavaScript de contrat DOM : filtres, preuves et export ; il utilise un DOM simulé, pas un vrai navigateur. Vérifier les exécutions actuelles dans Actions sur GitHub ; les tests locaux ne prouvent pas le fonctionnement des SIEM éditeurs.
 
 ## Tree complet des dossiers
 
@@ -204,6 +210,7 @@ Cybersecurity/
 │   ├── Security-Best-Practices/
 │   └── Social-Engineering/
 ├── 15-Framework-Mapping/
+├── 16-pinkred-Purple-Team-Reference/
 ├── assets/
 ├── docs/
 └── tests/
