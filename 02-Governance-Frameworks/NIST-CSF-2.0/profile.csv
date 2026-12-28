@@ -1,0 +1,7 @@
+fonction,etat_actuel_simule_0_3,cible_0_3,action,responsable,preuve
+GV,1,3,Charte SOC, comité et propriétaire des risques,Responsable sécurité,PSSI approuvée
+ID,1,3,Inventaire des sources et couverture des actifs critiques,Responsable sécurité,Inventaire signé
+PR,1,3,Limiter accès SIEM et chiffrer les flux,Responsable sécurité,Revue IAM et TLS
+DE,1,3,Déployer les cas de détection et qualifier,Responsable sécurité,Tests positifs/négatifs
+RS,1,3,Qualifier, escalader, contenir après autorisation,Responsable sécurité,Fiche et chronologie
+RC,1,3,Tester la restauration du SIEM et des services,Responsable sécurité,Rapport RTO/RPO

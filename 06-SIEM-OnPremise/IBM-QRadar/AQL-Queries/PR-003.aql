@@ -1,0 +1,4 @@
+SELECT "PR Event ID", "PR User", "PR Source IP", "PR Type", "PR Signal"
+FROM events
+WHERE "PR Lab" = 'pinkred' AND "PR Type" = 'account_created' AND "PR Signal" = 'review'
+LAST 30 MINUTES

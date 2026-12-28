@@ -1,0 +1,14 @@
+<!doctype html>
+<!-- Brand: pinkred | Redha Ferdi | 2026 -->
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>pinkred · SOC dashboard</title><style>__CSS__</style></head>
+<body><header><img src="data:image/webp;base64,__LOGO__" alt="pinkred"><div><strong>pinkred</strong><small>Security Operations Lab · Redha Ferdi</small></div><span class="lab">● SIMULATION LOCALE</span></header>
+<main><div class="heading"><div><h1>Vue opérationnelle SOC</h1><p id="period">Corpus synthétique · UTC</p></div><button id="export">Exporter les alertes JSON</button></div>
+<section class="metrics" aria-label="Indicateurs"><article><small>Événements</small><b id="events">—</b><span>Corpus complet</span></article><article><small>Alertes</small><b id="alerts">—</b><span>Signaux à qualifier</span></article><article><small>Gravité élevée</small><b id="high">—</b><span>Priorité de revue</span></article><article><small>Sources</small><b id="sources">—</b><span>Types de télémétrie</span></article></section>
+<div class="charts"><section class="panel"><h2>Événements par source</h2><div id="sourcechart"></div></section><section class="panel"><h2>Chronologie des alertes · UTC</h2><div id="timeline"></div></section></div>
+<section class="panel"><div class="section-title"><h2>File de triage</h2><span id="shown"></span></div><div class="filters"><label>Recherche<input id="search" placeholder="Compte, IP, règle, hôte"></label><label>Gravité<select id="severity"><option value="">Toutes</option><option value="high">Élevée</option><option value="medium">Moyenne</option></select></label><label>Source<select id="source"><option value="">Toutes</option></select></label><button id="reset">Réinitialiser</button></div>
+<div class="scroll"><table><thead><tr><th>Heure UTC</th><th>Alerte</th><th>Gravité</th><th>Compte / IP</th><th>Source</th><th>Preuves</th></tr></thead><tbody id="rows"></tbody></table></div><p id="empty" hidden>Aucune alerte correspondant aux filtres.</p></section>
+<section class="panel" id="detail" hidden><div class="section-title"><h2 id="detailtitle">Preuves</h2><button id="close">Fermer</button></div><p id="detaildesc"></p><div id="evidence"></div></section>
+<footer>© 2026 Redha Ferdi · Brand: pinkred · Données fictives, aucune action exécutée. Une alerte n'est pas un incident confirmé.</footer></main>
+<script type="application/json" id="data">__DATA__</script><script>__JS__</script></body></html>

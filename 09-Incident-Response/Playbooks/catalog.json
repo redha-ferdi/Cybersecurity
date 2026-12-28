@@ -1,0 +1,122 @@
+[
+  {
+    "id": "PB-001",
+    "title": "Échecs d’authentification répétés",
+    "file": "PB-001-Repeated-Login-Failures.md",
+    "rule_id": "PR-001",
+    "initial_priority": "P3",
+    "mode": "synthetic_exercise"
+  },
+  {
+    "id": "PB-002",
+    "title": "Connexion suspecte",
+    "file": "PB-002-Suspicious-Login.md",
+    "rule_id": "PR-002",
+    "initial_priority": "P2",
+    "mode": "synthetic_exercise"
+  },
+  {
+    "id": "PB-003",
+    "title": "Création de compte non autorisée",
+    "file": "PB-003-Unauthorized-Account-Creation.md",
+    "rule_id": "PR-003",
+    "initial_priority": "P2",
+    "mode": "synthetic_exercise"
+  },
+  {
+    "id": "PB-004",
+    "title": "Modification de privilèges sensibles",
+    "file": "PB-004-Privilege-Escalation.md",
+    "rule_id": "PR-004",
+    "initial_priority": "P2",
+    "mode": "synthetic_exercise"
+  },
+  {
+    "id": "PB-005",
+    "title": "Alerte PowerShell",
+    "file": "PB-005-PowerShell-Alert.md",
+    "rule_id": "PR-005",
+    "initial_priority": "P2",
+    "mode": "synthetic_exercise"
+  },
+  {
+    "id": "PB-006",
+    "title": "Effacement ou altération de journaux",
+    "file": "PB-006-Log-Tampering.md",
+    "rule_id": "PR-006",
+    "initial_priority": "P2",
+    "mode": "synthetic_exercise"
+  },
+  {
+    "id": "PB-007",
+    "title": "Activité DNS suspecte",
+    "file": "PB-007-DNS-Alert.md",
+    "rule_id": "PR-007",
+    "initial_priority": "P2",
+    "mode": "synthetic_exercise"
+  },
+  {
+    "id": "PB-008",
+    "title": "Malware / alerte EDR",
+    "file": "PB-008-Malware-EDR.md",
+    "rule_id": "PR-008",
+    "initial_priority": "P2",
+    "mode": "synthetic_exercise"
+  },
+  {
+    "id": "PB-009",
+    "title": "Phishing / hameçonnage",
+    "file": "PB-009-Phishing.md",
+    "rule_id": null,
+    "initial_priority": "P2",
+    "mode": "tabletop_only"
+  },
+  {
+    "id": "PB-010",
+    "title": "Ransomware",
+    "file": "PB-010-Ransomware.md",
+    "rule_id": null,
+    "initial_priority": "P1",
+    "mode": "tabletop_only"
+  },
+  {
+    "id": "PB-011",
+    "title": "Fuite de données / exfiltration présumée",
+    "file": "PB-011-Data-Breach.md",
+    "rule_id": null,
+    "initial_priority": "P1",
+    "mode": "tabletop_only"
+  },
+  {
+    "id": "PB-012",
+    "title": "DDoS / indisponibilité réseau",
+    "file": "PB-012-DDoS.md",
+    "rule_id": null,
+    "initial_priority": "P1",
+    "mode": "tabletop_only"
+  },
+  {
+    "id": "PB-013",
+    "title": "Perte de collecte SIEM",
+    "file": "PB-013-SIEM-Collection-Outage.md",
+    "rule_id": null,
+    "initial_priority": "P2",
+    "mode": "tabletop_only"
+  },
+  {
+    "id": "PB-014",
+    "title": "Vulnérabilité critique",
+    "file": "PB-014-Critical-Vulnerability.md",
+    "rule_id": null,
+    "initial_priority": "P2",
+    "mode": "tabletop_only"
+  },
+  {
+    "id": "PB-015",
+    "title": "Perte ou vol d’un équipement",
+    "file": "PB-015-Lost-Device.md",
+    "rule_id": null,
+    "initial_priority": "P2",
+    "mode": "tabletop_only"
+  }
+]

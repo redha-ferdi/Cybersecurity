@@ -1,37 +1,218 @@
-# Cybersecurity | Redha Ferdi
+# pinkred Security & SOC Lab — Cybersecurity V2.1
 
-Dépôt technique consacré à la gouvernance de la sécurité, à l'analyse des risques, à la réponse aux incidents et à l'automatisation défensive.
+![Emblème pinkred](assets/pinkred.webp)
 
-Mon parcours couvre l'infrastructure IT, les opérations, le management technique et les responsabilités RSSI, notamment dans le secteur de la santé. Ce dépôt rassemble des exemples de livrables et des exercices reproductibles pour illustrer ces domaines.
+**Redha Ferdi · Infrastructure IT · Cybersecurity · SOC · Governance**
 
-## Explorer le dépôt
+Laboratoire de sécurité défensif et reproductible sur des données synthétiques. Les travaux V1 sont migrés et conservés. Les exemples éditeurs ne constituent pas des installations effectives.
 
-| Domaine | Livrable |
-| --- | --- |
-| Gouvernance | [PSSI : trame et objectifs](01-governance/pssi.md), [NIST CSF 2.0](01-governance/nist-csf.md), [référentiels](01-governance/referentiels.md) |
-| Audit | [Étude de cas Botium Toys](02-audits/botium-toys/README.md), [grille d'audit](02-audits/grille-audit.md) |
-| Risques | [Registre et plan de traitement](03-risk-management/registre-risques.md), [atelier inspiré d'EBIOS RM](03-risk-management/atelier-ebios.md) |
-| Réponse aux incidents | [Phishing](04-incident-response/phishing.md), [ransomware](04-incident-response/ransomware.md), [fiche incident](04-incident-response/fiche-incident.md) |
-| Laboratoire SOC | [Analyse de journaux et triage](05-security-lab/README.md), [données fictives](05-security-lab/data/auth.csv), [revue de durcissement](05-security-lab/hardening.md) |
-| Automatisation | [Outils Python défensifs](06-automation/README.md), [tests](tests/) |
-| Sensibilisation | [Mémo phishing](07-awareness/phishing.md) |
+## Explorer les 15 domaines
 
-## Exécuter les démonstrations
+| Projet | Contenu |
+|---|---|
+| [01-Security-Fundamentals](01-Security-Fundamentals/) | CIA, contrôles, Zero Trust et défense en profondeur |
+| [02-Governance-Frameworks](02-Governance-Frameworks/) | CISSP (8 domaines), NIST CSF 2.0, NIST RMF, SP 800-53, ISO et PSSI |
+| [03-Audit-Compliance](03-Audit-Compliance/) | Audit Botium Toys conservé, checklist et restitution |
+| [04-Risk-Management](04-Risk-Management/) | EBIOS RM, registre, évaluation et traitement |
+| [05-SIEM-Cloud](05-SIEM-Cloud/) | Splunk Cloud et Google Chronicle / SecOps |
+| [06-SIEM-OnPremise](06-SIEM-OnPremise/) | Splunk Enterprise, Wazuh et IBM QRadar |
+| [07-SOC-Operations](07-SOC-Operations/) | Triage, investigation, hunting, niveaux SOC et KPI |
+| [08-Detection-Engineering](08-Detection-Engineering/) | ATT&CK, Sigma et sources de télémétrie |
+| [09-Incident-Response](09-Incident-Response/) | 15 playbooks opérationnels, outils prescrits et crise |
+| [10-Security-Architecture](10-Security-Architecture/) | Cloud, on-prem, hybride, HA, PRA, rétention, TCO |
+| [11-Security-Automation](11-Security-Automation/) | Python et PowerShell local |
+| [12-pinkred-SIEM-Simulator](12-pinkred-SIEM-Simulator/) | Moteur Python de simulation |
+| [13-pinkred-SOC-Dashboard](13-pinkred-SOC-Dashboard/) | Dashboard HTML local interactif |
+| [14-Security-Awareness](14-Security-Awareness/) | Sensibilisation |
+| [15-Framework-Mapping](15-Framework-Mapping/) | Correspondances et comparaison SIEM |
 
-Python 3.10+ ; aucune dépendance externe.
+## Cinq plateformes SIEM
 
+| Plateforme | Mode | Règles |
+|---|---|---|
+| [Splunk Cloud](05-SIEM-Cloud/Splunk-Cloud/) | Cloud | SPL |
+| [Google Chronicle / SecOps](05-SIEM-Cloud/Google-Chronicle/) | Cloud | UDM / YARA-L |
+| [Splunk Enterprise](06-SIEM-OnPremise/Splunk-Enterprise/) | On-premise | SPL |
+| [Wazuh](06-SIEM-OnPremise/Wazuh/) | On-premise | XML |
+| [IBM QRadar](06-SIEM-OnPremise/IBM-QRadar/) | On-premise | AQL / CRE |
+
+## Playbooks opérationnels SOC
+
+[Catalogue des 15 playbooks](09-Incident-Response/Playbooks/README.md) : 8 reliés aux alertes synthétiques PR-001 à PR-008, 7 supplémentaires sur table. Chaque procédure définit déclencheur, outils, rôles, décisions, preuves et clôture. [Exemple de triage](09-Incident-Response/Playbooks/example-PR-001.md). Approche inspirée de [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final).
+
+## Architecture logique
+
+```mermaid
+flowchart LR
+ A[Corpus synthétique commun] --> B[Validation et normalisation]
+ B --> C[Simulateur Python]
+ B -. mapping .-> D[Splunk Cloud]
+ B -. mapping .-> E[Google SecOps]
+ B -. mapping .-> F[Splunk Enterprise]
+ B -. mapping .-> G[Wazuh]
+ B -. mapping .-> H[QRadar]
+ C --> I[Dashboard local]
+ I --> J[Revue humaine]
+```
+Les cinq destinations sont des alternatives étudiées, pas des intégrations actives.
+
+## Démarrage rapide
+Python 3.10+, bibliothèque standard uniquement. Depuis la racine :
 ```bash
-python 06-automation/analyze_auth.py 05-security-lab/data/auth.csv
+python 12-pinkred-SIEM-Simulator/src/pinkred_siem.py
+python 13-pinkred-SOC-Dashboard/src/build_dashboard.py
 python -m unittest discover -s tests -v
 ```
+Ouvrir le fichier [dashboard.html](13-pinkred-SOC-Dashboard/dashboard.html) dans un navigateur local (télécharger depuis GitHub plutôt que compter sur le rendu GitHub). Le rapport [JSON](12-pinkred-SIEM-Simulator/reports/sample-report.json) contient 100 événements fictifs, 8 alertes dont 3 élevées ; aucun incident réel ni SLA calculé. Les vues sont filtrables par source, gravité et texte ; détails des preuves et export JSON.
 
-## Périmètre et transparence
+Les sept signaux simples sont préclassés dans le scénario. La corrélation des échecs est effectuée sur une fenêtre fixe UTC de 5 min ; les produits utilisant une fenêtre glissante peuvent différer. Les requêtes éditeurs, le mapping UDM et les fragments XML sont des exemples non exécutés nativement ; la validation locale porte sur le moteur, la structure des exemples et la génération HTML.
 
-Les documents sont des modèles et simulations pédagogiques, non des rapports de mission réels. Botium Toys est une organisation fictive du cursus Google Cybersecurity sur Coursera. Les contenus et scripts ont été préparés avec l'assistance d'une IA et doivent être relus et appropriés avant une présentation professionnelle. Aucun accès à un système tiers, aucune donnée client réelle, aucun secret ni identifiant personnel. Les préconisations ne constituent pas une certification ni une attestation de conformité.
+## Validation locale
+34 tests Python réussis (moteur, données, structures de règles, rendu HTML, outils V1). Test JavaScript de contrat DOM : filtres, preuves et export ; il utilise un DOM simulé, pas un vrai navigateur. Le workflow GitHub Actions est fourni mais n’a pas encore été exécuté sur GitHub.
 
-Portfolio : https://redha-ferdi.github.io/ (lien utilisable une fois le site publié).
+## Tree complet des dossiers
 
-## Interface de démonstration
+```text
+Cybersecurity/
+├── 01-Security-Fundamentals/
+│   ├── CIA-Triad/
+│   ├── Defense-in-Depth/
+│   ├── Security-Controls/
+│   └── Zero-Trust/
+├── 02-Governance-Frameworks/
+│   ├── CISSP/
+│   │   ├── D01-Security-Risk-Management/
+│   │   ├── D02-Asset-Security/
+│   │   ├── D03-Security-Architecture/
+│   │   ├── D04-Network-Security/
+│   │   ├── D05-IAM/
+│   │   ├── D06-Assessment-Testing/
+│   │   ├── D07-Security-Operations/
+│   │   └── D08-Software-Security/
+│   ├── ISO-27001-27002/
+│   ├── NIST-CSF-2.0/
+│   │   ├── Detect/
+│   │   ├── Govern/
+│   │   ├── Identify/
+│   │   ├── Protect/
+│   │   ├── Recover/
+│   │   └── Respond/
+│   ├── NIST-RMF/
+│   │   ├── Assess/
+│   │   ├── Authorize/
+│   │   ├── Categorize/
+│   │   ├── Implement/
+│   │   ├── Monitor/
+│   │   ├── Prepare/
+│   │   └── Select/
+│   ├── NIST-SP-800-53/
+│   └── PSSI/
+├── 03-Audit-Compliance/
+│   ├── Audit-Reports/
+│   ├── Botium-Toys/
+│   ├── Compliance-Checklist/
+│   └── Internal-Security-Audit/
+├── 04-Risk-Management/
+│   ├── EBIOS-RM/
+│   ├── Risk-Assessment/
+│   ├── Risk-Register/
+│   └── Risk-Treatment-Plan/
+├── 05-SIEM-Cloud/
+│   ├── Google-Chronicle/
+│   │   ├── Architecture/
+│   │   ├── Dashboards/
+│   │   ├── UDM/
+│   │   ├── Use-Cases/
+│   │   └── YARA-L-Rules/
+│   └── Splunk-Cloud/
+│       ├── Architecture/
+│       ├── Configuration/
+│       ├── Dashboards/
+│       ├── SPL-Queries/
+│       └── Use-Cases/
+├── 06-SIEM-OnPremise/
+│   ├── IBM-QRadar/
+│   │   ├── AQL-Queries/
+│   │   ├── Architecture/
+│   │   ├── CRE-Rules/
+│   │   ├── DSM/
+│   │   ├── Installation/
+│   │   ├── Log-Sources/
+│   │   └── Offenses/
+│   ├── Splunk-Enterprise/
+│   │   ├── Architecture/
+│   │   ├── Configuration/
+│   │   ├── Dashboards/
+│   │   ├── Forwarders/
+│   │   ├── Installation/
+│   │   └── SPL-Queries/
+│   └── Wazuh/
+│       ├── Agents/
+│       ├── Architecture/
+│       ├── Dashboards/
+│       ├── Decoders/
+│       ├── Installation/
+│       └── Rules/
+├── 07-SOC-Operations/
+│   ├── Alert-Triage/
+│   ├── Investigation/
+│   ├── SOC-Level-1/
+│   ├── SOC-Level-2/
+│   ├── SOC-Level-3/
+│   ├── SOC-Metrics-KPI/
+│   └── Threat-Hunting/
+├── 08-Detection-Engineering/
+│   ├── Active-Directory/
+│   ├── EDR-XDR/
+│   ├── Firewall-VPN/
+│   ├── Linux-Logs/
+│   ├── MITRE-ATTACK/
+│   ├── Sigma-Rules/
+│   └── Windows-Events/
+├── 09-Incident-Response/
+│   ├── Account-Compromise/
+│   ├── Crisis-Management/
+│   ├── Data-Breach/
+│   ├── Phishing/
+│   ├── Playbooks/
+│   └── Ransomware/
+├── 10-Security-Architecture/
+│   ├── Disaster-Recovery/
+│   ├── High-Availability/
+│   ├── Hybrid-SOC/
+│   ├── Log-Retention/
+│   ├── SIEM-Cloud-Architecture/
+│   ├── SIEM-OnPremise-Architecture/
+│   └── Sizing-TCO/
+├── 11-Security-Automation/
+│   ├── File-Integrity/
+│   ├── Log-Analysis/
+│   ├── PowerShell/
+│   ├── Python/
+│   └── Reporting/
+├── 12-pinkred-SIEM-Simulator/
+│   ├── datasets/
+│   ├── detection-rules/
+│   ├── reports/
+│   └── src/
+├── 13-pinkred-SOC-Dashboard/
+│   ├── src/
+│   ├── static/
+│   └── templates/
+├── 14-Security-Awareness/
+│   ├── Phishing/
+│   ├── Security-Best-Practices/
+│   └── Social-Engineering/
+├── 15-Framework-Mapping/
+├── assets/
+├── docs/
+└── tests/
++ .github/workflows/tests.yml
+```
 
-[Ouvrir le tableau de bord](dashboard/index.html) en local après téléchargement du dépôt (double-clic sur le fichier HTML). Aucun serveur, compte, dépendance externe ni accès réseau requis. Les indicateurs utilisent les exemples existants ; les résultats ne représentent pas un système réel.
+[Inventaire fichiers](TREE.md) · [Guide de migration V1](MIGRATION.md) · [Mise à jour V2.1](UPDATE-V2.1.md).
 
+## Confidentialité et transparence
+Les données et audits sont des exercices fictifs, sans accès à un SI réel. Développement assisté par IA et à relire avant usage professionnel. CISSP est étudié, pas revendiqué comme certification. Aucun droit de rediffusion particulier n’est déclaré pour les travaux ; conserver les mentions tierces et choisir une licence si souhaité. La présence d'un dossier ou d'une correspondance ne démontre ni certification ni conformité.
+
+Brand: **pinkred** · Redha Ferdi · [GitHub](https://github.com/redha-ferdi) · [Portfolio](https://redha-ferdi.github.io)

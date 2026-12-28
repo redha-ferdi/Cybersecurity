@@ -1,0 +1,1 @@
+index=pinkred_lab sourcetype="pinkred:json" | spath | spath path=source output=lab_source | search lab="pinkred" | stats dc(event_id) AS events BY lab_source

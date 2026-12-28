@@ -1,0 +1,17 @@
+rule pinkred_pr_001 {
+  meta:
+    author = "Redha Ferdi"
+    description = "PR-001 synthetic detection"
+    severity = "Medium"
+  events:
+    $e.metadata.vendor_name = "pinkred"
+    $e.metadata.event_type = "USER_LOGIN"
+    $e.metadata.product_event_type = "pinkred:auth_failure:normal"
+    $e.security_result.action = "FAIL"
+    $e.principal.user.userid = $user
+    $e.principal.ip = $ip
+  match:
+    $user, $ip over 5m
+  condition:
+    #e >= 5
+}

@@ -1,0 +1,7 @@
+index=pinkred_lab sourcetype="pinkred:json"
+| spath
+| spath path=source output=lab_source
+| spath path=host output=lab_host
+| search lab="pinkred" event_type="auth_failure"
+| stats dc(event_id) AS failures values(event_id) AS evidence BY lab_bucket user source_ip
+| where failures >= 5

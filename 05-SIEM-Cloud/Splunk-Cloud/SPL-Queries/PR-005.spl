@@ -1,0 +1,6 @@
+index=pinkred_lab sourcetype="pinkred:json"
+| spath
+| spath path=source output=lab_source
+| spath path=host output=lab_host
+| search lab="pinkred" event_type="powershell_alert" signal="review"
+| table timestamp event_id user source_ip lab_source lab_host event_type signal

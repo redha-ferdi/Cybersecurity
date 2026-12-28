@@ -1,0 +1,101 @@
+lab,event_id,timestamp,lab_bucket,source,host,user,source_ip,event_type,signal,message
+pinkred,EV-0001,2026-12-28T08:00:00Z,1798444800,vpn,lab-host-00,lab-user-00,192.0.2.10,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0002,2026-12-28T08:00:12Z,1798444800,windows,lab-host-01,lab-user-01,192.0.2.11,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0003,2026-12-28T08:00:24Z,1798444800,vpn,lab-host-02,lab-user-02,192.0.2.12,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0004,2026-12-28T08:00:36Z,1798444800,windows,lab-host-03,lab-user-03,192.0.2.13,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0005,2026-12-28T08:01:00Z,1798444800,vpn,lab-host-04,lab-user-04,192.0.2.14,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0006,2026-12-28T08:01:12Z,1798444800,windows,lab-host-05,lab-user-05,192.0.2.15,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0007,2026-12-28T08:01:24Z,1798444800,vpn,lab-host-00,lab-user-06,192.0.2.16,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0008,2026-12-28T08:01:36Z,1798444800,windows,lab-host-01,lab-user-07,192.0.2.17,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0009,2026-12-28T08:02:00Z,1798444800,vpn,lab-host-02,lab-user-08,192.0.2.18,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0010,2026-12-28T08:02:12Z,1798444800,windows,lab-host-03,lab-user-00,192.0.2.10,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0011,2026-12-28T08:02:24Z,1798444800,vpn,lab-host-04,lab-user-01,192.0.2.11,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0012,2026-12-28T08:02:36Z,1798444800,windows,lab-host-05,lab-user-02,192.0.2.12,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0013,2026-12-28T08:03:00Z,1798444800,vpn,lab-host-00,lab-user-03,192.0.2.13,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0014,2026-12-28T08:03:12Z,1798444800,windows,lab-host-01,lab-user-04,192.0.2.14,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0015,2026-12-28T08:03:24Z,1798444800,vpn,lab-host-02,lab-user-05,192.0.2.15,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0016,2026-12-28T08:03:36Z,1798444800,windows,lab-host-03,lab-user-06,192.0.2.16,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0017,2026-12-28T08:04:00Z,1798444800,vpn,lab-host-04,lab-user-07,192.0.2.17,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0018,2026-12-28T08:04:12Z,1798444800,windows,lab-host-05,lab-user-08,192.0.2.18,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0019,2026-12-28T08:04:24Z,1798444800,vpn,lab-host-00,lab-user-00,192.0.2.10,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0020,2026-12-28T08:04:36Z,1798444800,windows,lab-host-01,lab-user-01,192.0.2.11,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0021,2026-12-28T08:05:00Z,1798445100,vpn,lab-host-02,lab-user-02,192.0.2.12,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0022,2026-12-28T08:05:00Z,1798445100,vpn,lab-server-01,lab-svc,198.51.100.24,auth_failure,normal,Échec connexion fictif
+pinkred,EV-0023,2026-12-28T08:05:12Z,1798445100,windows,lab-host-03,lab-user-03,192.0.2.13,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0024,2026-12-28T08:05:19Z,1798445100,vpn,lab-server-01,lab-svc,198.51.100.24,auth_failure,normal,Échec connexion fictif
+pinkred,EV-0025,2026-12-28T08:05:24Z,1798445100,vpn,lab-host-04,lab-user-04,192.0.2.14,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0026,2026-12-28T08:05:36Z,1798445100,windows,lab-host-05,lab-user-05,192.0.2.15,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0027,2026-12-28T08:05:38Z,1798445100,vpn,lab-server-01,lab-svc,198.51.100.24,auth_failure,normal,Échec connexion fictif
+pinkred,EV-0028,2026-12-28T08:05:57Z,1798445100,vpn,lab-server-01,lab-svc,198.51.100.24,auth_failure,normal,Échec connexion fictif
+pinkred,EV-0029,2026-12-28T08:06:00Z,1798445100,vpn,lab-host-00,lab-user-06,192.0.2.16,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0030,2026-12-28T08:06:12Z,1798445100,windows,lab-host-01,lab-user-07,192.0.2.17,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0031,2026-12-28T08:06:16Z,1798445100,vpn,lab-server-01,lab-svc,198.51.100.24,auth_failure,normal,Échec connexion fictif
+pinkred,EV-0032,2026-12-28T08:06:24Z,1798445100,vpn,lab-host-02,lab-user-08,192.0.2.18,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0033,2026-12-28T08:06:36Z,1798445100,windows,lab-host-03,lab-user-00,192.0.2.10,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0034,2026-12-28T08:07:00Z,1798445100,vpn,lab-host-04,lab-user-01,192.0.2.11,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0035,2026-12-28T08:07:12Z,1798445100,windows,lab-host-05,lab-user-02,192.0.2.12,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0036,2026-12-28T08:07:24Z,1798445100,vpn,lab-host-00,lab-user-03,192.0.2.13,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0037,2026-12-28T08:07:36Z,1798445100,windows,lab-host-01,lab-user-04,192.0.2.14,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0038,2026-12-28T08:08:00Z,1798445100,vpn,lab-host-02,lab-user-05,192.0.2.15,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0039,2026-12-28T08:08:12Z,1798445100,windows,lab-host-03,lab-user-06,192.0.2.16,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0040,2026-12-28T08:08:24Z,1798445100,vpn,lab-host-04,lab-user-07,192.0.2.17,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0041,2026-12-28T08:08:36Z,1798445100,windows,lab-host-05,lab-user-08,192.0.2.18,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0042,2026-12-28T08:09:00Z,1798445100,vpn,lab-host-00,lab-user-00,192.0.2.10,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0043,2026-12-28T08:09:12Z,1798445100,windows,lab-host-01,lab-user-01,192.0.2.11,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0044,2026-12-28T08:09:24Z,1798445100,vpn,lab-host-02,lab-user-02,192.0.2.12,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0045,2026-12-28T08:09:36Z,1798445100,windows,lab-host-03,lab-user-03,192.0.2.13,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0046,2026-12-28T08:10:00Z,1798445400,vpn,lab-host-04,lab-user-04,192.0.2.14,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0047,2026-12-28T08:10:00Z,1798445400,linux,lab-server-01,lab-user-01,203.0.113.8,auth_failure,normal,Échec isolé sous seuil
+pinkred,EV-0048,2026-12-28T08:10:12Z,1798445400,windows,lab-host-05,lab-user-05,192.0.2.15,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0049,2026-12-28T08:10:17Z,1798445400,linux,lab-server-01,lab-user-01,203.0.113.8,auth_failure,normal,Échec isolé sous seuil
+pinkred,EV-0050,2026-12-28T08:10:24Z,1798445400,vpn,lab-host-00,lab-user-06,192.0.2.16,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0051,2026-12-28T08:10:34Z,1798445400,linux,lab-server-01,lab-user-01,203.0.113.8,auth_failure,normal,Échec isolé sous seuil
+pinkred,EV-0052,2026-12-28T08:10:36Z,1798445400,windows,lab-host-01,lab-user-07,192.0.2.17,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0053,2026-12-28T08:10:51Z,1798445400,linux,lab-server-01,lab-user-01,203.0.113.8,auth_failure,normal,Échec isolé sous seuil
+pinkred,EV-0054,2026-12-28T08:11:00Z,1798445400,vpn,lab-host-02,lab-user-08,192.0.2.18,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0055,2026-12-28T08:11:12Z,1798445400,windows,lab-host-03,lab-user-00,192.0.2.10,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0056,2026-12-28T08:11:24Z,1798445400,vpn,lab-host-04,lab-user-01,192.0.2.11,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0057,2026-12-28T08:11:36Z,1798445400,windows,lab-host-05,lab-user-02,192.0.2.12,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0058,2026-12-28T08:12:00Z,1798445400,vpn,lab-host-00,lab-user-03,192.0.2.13,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0059,2026-12-28T08:12:12Z,1798445400,windows,lab-host-01,lab-user-04,192.0.2.14,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0060,2026-12-28T08:12:24Z,1798445400,vpn,lab-host-02,lab-user-05,192.0.2.15,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0061,2026-12-28T08:12:36Z,1798445400,windows,lab-host-03,lab-user-06,192.0.2.16,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0062,2026-12-28T08:13:00Z,1798445400,vpn,lab-host-04,lab-user-07,192.0.2.17,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0063,2026-12-28T08:13:12Z,1798445400,windows,lab-host-05,lab-user-08,192.0.2.18,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0064,2026-12-28T08:13:24Z,1798445400,vpn,lab-host-00,lab-user-00,192.0.2.10,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0065,2026-12-28T08:13:36Z,1798445400,windows,lab-host-01,lab-user-01,192.0.2.11,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0066,2026-12-28T08:14:00Z,1798445400,vpn,lab-host-02,lab-user-02,192.0.2.12,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0067,2026-12-28T08:14:12Z,1798445400,windows,lab-host-03,lab-user-03,192.0.2.13,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0068,2026-12-28T08:14:24Z,1798445400,vpn,lab-host-04,lab-user-04,192.0.2.14,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0069,2026-12-28T08:14:30Z,1798445400,vpn,lab-server-01,lab-boundary,203.0.113.22,auth_failure,normal,Échec près frontière de fenêtre
+pinkred,EV-0070,2026-12-28T08:14:36Z,1798445400,windows,lab-host-05,lab-user-05,192.0.2.15,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0071,2026-12-28T08:14:40Z,1798445400,vpn,lab-server-01,lab-boundary,203.0.113.22,auth_failure,normal,Échec près frontière de fenêtre
+pinkred,EV-0072,2026-12-28T08:14:50Z,1798445400,vpn,lab-server-01,lab-boundary,203.0.113.22,auth_failure,normal,Échec près frontière de fenêtre
+pinkred,EV-0073,2026-12-28T08:15:00Z,1798445700,vpn,lab-host-00,lab-user-06,192.0.2.16,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0074,2026-12-28T08:15:00Z,1798445700,vpn,lab-server-01,lab-boundary,203.0.113.22,auth_failure,normal,Échec près frontière de fenêtre
+pinkred,EV-0075,2026-12-28T08:15:10Z,1798445700,vpn,lab-server-01,lab-boundary,203.0.113.22,auth_failure,normal,Échec près frontière de fenêtre
+pinkred,EV-0076,2026-12-28T08:15:12Z,1798445700,windows,lab-host-01,lab-user-07,192.0.2.17,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0077,2026-12-28T08:15:24Z,1798445700,vpn,lab-host-02,lab-user-08,192.0.2.18,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0078,2026-12-28T08:15:36Z,1798445700,windows,lab-host-03,lab-user-00,192.0.2.10,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0079,2026-12-28T08:16:00Z,1798445700,vpn,lab-host-04,lab-user-01,192.0.2.11,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0080,2026-12-28T08:16:12Z,1798445700,windows,lab-host-05,lab-user-02,192.0.2.12,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0081,2026-12-28T08:16:24Z,1798445700,vpn,lab-host-00,lab-user-03,192.0.2.13,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0082,2026-12-28T08:16:36Z,1798445700,windows,lab-host-01,lab-user-04,192.0.2.14,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0083,2026-12-28T08:17:00Z,1798445700,vpn,lab-host-02,lab-user-05,192.0.2.15,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0084,2026-12-28T08:17:12Z,1798445700,windows,lab-host-03,lab-user-06,192.0.2.16,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0085,2026-12-28T08:17:24Z,1798445700,vpn,lab-host-04,lab-user-07,192.0.2.17,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0086,2026-12-28T08:17:36Z,1798445700,windows,lab-host-05,lab-user-08,192.0.2.18,auth_success,normal,Connexion habituelle fictive
+pinkred,EV-0087,2026-12-28T08:20:00Z,1798446000,vpn,lab-server-01,lab-review,198.51.100.45,auth_success,review,Connexion à examiner — signal fictif
+pinkred,EV-0088,2026-12-28T08:20:15Z,1798446000,vpn,lab-server-01,lab-approved,192.0.2.34,auth_success,normal,Événement bénin ou autorisé du scénario
+pinkred,EV-0089,2026-12-28T08:21:00Z,1798446000,windows,lab-server-01,lab-review,198.51.100.45,account_created,review,Création de compte à examiner — signal fictif
+pinkred,EV-0090,2026-12-28T08:21:15Z,1798446000,windows,lab-server-01,lab-approved,192.0.2.34,account_created,normal,Événement bénin ou autorisé du scénario
+pinkred,EV-0091,2026-12-28T08:22:00Z,1798446000,windows,lab-server-01,lab-review,198.51.100.45,privilege_change,review,Modification de droits sensibles — signal fictif
+pinkred,EV-0092,2026-12-28T08:22:15Z,1798446000,windows,lab-server-01,lab-approved,192.0.2.34,privilege_change,normal,Événement bénin ou autorisé du scénario
+pinkred,EV-0093,2026-12-28T08:23:00Z,1798446000,windows,lab-server-01,lab-review,198.51.100.45,powershell_alert,review,Alerte PowerShell — signal fictif
+pinkred,EV-0094,2026-12-28T08:23:15Z,1798446000,windows,lab-server-01,lab-approved,192.0.2.34,powershell_alert,normal,Événement bénin ou autorisé du scénario
+pinkred,EV-0095,2026-12-28T08:24:00Z,1798446000,windows,lab-server-01,lab-review,198.51.100.45,log_clear,review,Effacement de journaux — signal fictif
+pinkred,EV-0096,2026-12-28T08:24:15Z,1798446000,windows,lab-server-01,lab-approved,192.0.2.34,log_clear,normal,Événement bénin ou autorisé du scénario
+pinkred,EV-0097,2026-12-28T08:25:00Z,1798446300,dns,lab-server-01,lab-review,198.51.100.45,dns_alert,review,Alerte DNS — signal fictif
+pinkred,EV-0098,2026-12-28T08:25:15Z,1798446300,dns,lab-server-01,lab-approved,192.0.2.34,dns_alert,normal,Événement bénin ou autorisé du scénario
+pinkred,EV-0099,2026-12-28T08:26:00Z,1798446300,edr,lab-server-01,lab-review,198.51.100.45,malware_alert,review,Alerte EDR malware — signal fictif
+pinkred,EV-0100,2026-12-28T08:26:15Z,1798446300,edr,lab-server-01,lab-approved,192.0.2.34,malware_alert,normal,Événement bénin ou autorisé du scénario

@@ -1,0 +1,70 @@
+<!-- Author: Redha Ferdi | Brand: pinkred | 2026 -->
+<group name="pinkred_lab,">
+  <rule id="110100" level="3">
+    <decoded_as>json</decoded_as>
+    <field name="lab">^pinkred$</field>
+    <field name="event_type">^auth_failure$</field>
+    <description>pinkred synthetic login failure</description>
+  </rule>
+  <rule id="110101" level="7" frequency="5" timeframe="300">
+    <if_matched_sid>110100</if_matched_sid>
+    <same_field>lab_correlation_key</same_field>
+    <description>pinkred PR-001 repeated login failures</description>
+    <mitre><id>T1110</id></mitre>
+  </rule>
+  <rule id="110102" level="7">
+    <decoded_as>json</decoded_as>
+    <field name="lab">^pinkred$</field>
+    <field name="event_type">^auth_success$</field>
+    <field name="signal">^review$</field>
+    <description>pinkred PR-002 synthetic signal</description>
+    <mitre><id>T1078</id></mitre>
+  </rule>
+  <rule id="110103" level="7">
+    <decoded_as>json</decoded_as>
+    <field name="lab">^pinkred$</field>
+    <field name="event_type">^account_created$</field>
+    <field name="signal">^review$</field>
+    <description>pinkred PR-003 synthetic signal</description>
+    <mitre><id>T1136</id></mitre>
+  </rule>
+  <rule id="110104" level="10">
+    <decoded_as>json</decoded_as>
+    <field name="lab">^pinkred$</field>
+    <field name="event_type">^privilege_change$</field>
+    <field name="signal">^review$</field>
+    <description>pinkred PR-004 synthetic signal</description>
+    <mitre><id>T1098</id></mitre>
+  </rule>
+  <rule id="110105" level="7">
+    <decoded_as>json</decoded_as>
+    <field name="lab">^pinkred$</field>
+    <field name="event_type">^powershell_alert$</field>
+    <field name="signal">^review$</field>
+    <description>pinkred PR-005 synthetic signal</description>
+    <mitre><id>T1059.001</id></mitre>
+  </rule>
+  <rule id="110106" level="10">
+    <decoded_as>json</decoded_as>
+    <field name="lab">^pinkred$</field>
+    <field name="event_type">^log_clear$</field>
+    <field name="signal">^review$</field>
+    <description>pinkred PR-006 synthetic signal</description>
+    <mitre><id>T1070.001</id></mitre>
+  </rule>
+  <rule id="110107" level="7">
+    <decoded_as>json</decoded_as>
+    <field name="lab">^pinkred$</field>
+    <field name="event_type">^dns_alert$</field>
+    <field name="signal">^review$</field>
+    <description>pinkred PR-007 synthetic signal</description>
+    <mitre><id>T1071.004</id></mitre>
+  </rule>
+  <rule id="110108" level="10">
+    <decoded_as>json</decoded_as>
+    <field name="lab">^pinkred$</field>
+    <field name="event_type">^malware_alert$</field>
+    <field name="signal">^review$</field>
+    <description>pinkred PR-008 synthetic signal</description>
+  </rule>
+</group>

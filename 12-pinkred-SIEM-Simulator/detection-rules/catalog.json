@@ -1,0 +1,66 @@
+[
+  {
+    "id": "PR-001",
+    "title": "Échecs répétés",
+    "event_type": "auth_failure",
+    "severity": "medium",
+    "mitre": "T1110",
+    "logic": "5 échecs même compte et IP, fenêtre fixe UTC de 5 min"
+  },
+  {
+    "id": "PR-002",
+    "title": "Connexion à examiner",
+    "event_type": "auth_success",
+    "severity": "medium",
+    "mitre": "T1078",
+    "logic": "Connexion signalée par le scénario"
+  },
+  {
+    "id": "PR-003",
+    "title": "Création de compte à examiner",
+    "event_type": "account_created",
+    "severity": "medium",
+    "mitre": "T1136",
+    "logic": "Création signalée hors contexte attendu"
+  },
+  {
+    "id": "PR-004",
+    "title": "Modification de droits sensibles",
+    "event_type": "privilege_change",
+    "severity": "high",
+    "mitre": "T1098",
+    "logic": "Changement de privilège signalé"
+  },
+  {
+    "id": "PR-005",
+    "title": "Alerte PowerShell",
+    "event_type": "powershell_alert",
+    "severity": "medium",
+    "mitre": "T1059.001",
+    "logic": "Signal préclassé de télémétrie, pas analyse de commandes"
+  },
+  {
+    "id": "PR-006",
+    "title": "Effacement de journaux",
+    "event_type": "log_clear",
+    "severity": "high",
+    "mitre": "T1070.001",
+    "logic": "Événement signalé de suppression de journal"
+  },
+  {
+    "id": "PR-007",
+    "title": "Alerte DNS",
+    "event_type": "dns_alert",
+    "severity": "medium",
+    "mitre": "T1071.004",
+    "logic": "Signal DNS préclassé, pas détection C2 autonome"
+  },
+  {
+    "id": "PR-008",
+    "title": "Alerte EDR malware",
+    "event_type": "malware_alert",
+    "severity": "high",
+    "mitre": "",
+    "logic": "Alerte EDR préclassée, technique non attribuée"
+  }
+]

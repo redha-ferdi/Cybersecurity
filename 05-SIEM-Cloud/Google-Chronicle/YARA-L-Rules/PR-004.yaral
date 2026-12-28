@@ -1,0 +1,11 @@
+rule pinkred_pr_004 {
+  meta:
+    author = "Redha Ferdi"
+    description = "PR-004 synthetic detection"
+    severity = "High"
+  events:
+    $e.metadata.vendor_name = "pinkred"
+    $e.metadata.product_event_type = "pinkred:privilege_change:review"
+  condition:
+    $e
+}

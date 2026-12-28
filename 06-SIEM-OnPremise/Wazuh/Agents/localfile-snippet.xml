@@ -1,0 +1,5 @@
+<!-- pinkred | Redha Ferdi | snippet only -->
+<localfile>
+  <location>/var/log/pinkred-lab/events.jsonl</location>
+  <log_format>json</log_format>
+</localfile>

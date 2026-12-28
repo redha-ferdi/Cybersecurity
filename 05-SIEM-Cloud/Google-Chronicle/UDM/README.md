@@ -1,0 +1,10 @@
+# Mapping UDM
+
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+[udm-events.jsonl](udm-events.jsonl) contient des objets UDM candidats, et non le corps complet ImportEvents. Ne pas les envoyer sans validation du schéma, du tenant et de la période. Le format utilise des champs camelCase JSON pour l’API ; les règles YARA-L utilisent des noms snake_case. L’API moderne attend une enveloppe inlineSource.events[].udm. [Documentation](https://docs.cloud.google.com/chronicle/docs/reference/ingestion-methods).
+
+Mapping : timestamp → metadata.eventTimestamp ; event_type + signal → metadata.productEventType ; event_id → metadata.productLogId ; host → target.hostname ; user → principal.user.userid ; source_ip → principal.ip. Pour les événements non-authentification, GENERIC_EVENT est un type de démonstration ; en production choisir les types UDM adaptés et leurs champs requis.
+
+---
+Brand: pinkred · Redha Ferdi · 2026

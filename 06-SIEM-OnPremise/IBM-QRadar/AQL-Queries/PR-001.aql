@@ -1,0 +1,6 @@
+SELECT "PR Bucket", "PR User", "PR Source IP", UNIQUECOUNT("PR Event ID") AS failures
+FROM events
+WHERE "PR Lab" = 'pinkred' AND "PR Type" = 'auth_failure'
+GROUP BY "PR Bucket", "PR User", "PR Source IP"
+HAVING failures >= 5
+LAST 30 MINUTES

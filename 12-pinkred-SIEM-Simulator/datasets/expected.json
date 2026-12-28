@@ -1,0 +1,15 @@
+{
+  "events": 100,
+  "alerts": 8,
+  "rule_ids": [
+    "PR-001",
+    "PR-002",
+    "PR-003",
+    "PR-004",
+    "PR-005",
+    "PR-006",
+    "PR-007",
+    "PR-008"
+  ],
+  "boundary_expected": "no alert fixed window"
+}

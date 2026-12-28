@@ -1,0 +1,1 @@
+evidence_id,incident_id,source,source_event_id,utc_collected,collector_role,storage_reference,sha256_if_applicable,access_restriction,transfer_reference,notes
