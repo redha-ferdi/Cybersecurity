@@ -1,8 +1,12 @@
 # Source fictive
 
-**pinkred Security & SOC Lab — Redha Ferdi**
 
 Créer une source de logs autorisée avec un mécanisme d’import/rejeu supporté. Conserver timestamps et identifiants ; limiter au laboratoire. Ne pas envoyer de syslog vers un serveur non autorisé.
 
----
-Brand: pinkred · Redha Ferdi · 2026
+<!-- pinkred:signature:start -->
+Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue. Les scénarios sont documentés et validés dans un environnement de laboratoire contrôlé.
+
+La validation porte exclusivement sur les scénarios explicitement testés ; les limites, prérequis et éléments non testés restent indiqués dans la documentation.
+
+**Redha Ferdi | pinkred**
+<!-- pinkred:signature:end -->

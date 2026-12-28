@@ -1,8 +1,12 @@
 # Rétention
 
-**pinkred Security & SOC Lab — Redha Ferdi**
 
 Définir des durées par finalité et contraintes applicables ; distinguer données chaudes et archives. Chiffrement, droits, purge vérifiée, export et conservation d’éléments d’enquête selon décision.
 
----
-Brand: pinkred · Redha Ferdi · 2026
+<!-- pinkred:signature:start -->
+Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue. Les scénarios sont documentés et validés dans un environnement de laboratoire contrôlé.
+
+La validation porte exclusivement sur les scénarios explicitement testés ; les limites, prérequis et éléments non testés restent indiqués dans la documentation.
+
+**Redha Ferdi | pinkred**
+<!-- pinkred:signature:end -->

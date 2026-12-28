@@ -1,6 +1,5 @@
 # CIA — confidentialité, intégrité, disponibilité
 
-**pinkred Security & SOC Lab — Redha Ferdi**
 
 | Objectif | Exemple IT | Vérification |
 |---|---|---|
@@ -10,5 +9,10 @@
 
 Cas santé fictif : restreindre le dossier patient, vérifier la traçabilité des modifications et garantir la continuité du service. CIA est un modèle, pas une certification.
 
----
-Brand: pinkred · Redha Ferdi · 2026
+<!-- pinkred:signature:start -->
+Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue. Les scénarios sont documentés et validés dans un environnement de laboratoire contrôlé.
+
+La validation porte exclusivement sur les scénarios explicitement testés ; les limites, prérequis et éléments non testés restent indiqués dans la documentation.
+
+**Redha Ferdi | pinkred**
+<!-- pinkred:signature:end -->

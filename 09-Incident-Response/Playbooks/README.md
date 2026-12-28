@@ -55,5 +55,10 @@ Le NIST SP 800-61 Rev. 3 est articulé avec le NIST CSF 2.0 : Govern, Identify e
 
 [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) (avril 2025). Les procédures sont originales et doivent être validées, adaptées et exercées avant emploi réel. Les 8 signaux du corpus sont couverts ; les 7 autres scénarios sont des exercices sur table. Aucune action automatique.
 
----
-Brand: pinkred · Redha Ferdi · 2026
+<!-- pinkred:signature:start -->
+Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue. Les scénarios sont documentés et validés dans un environnement de laboratoire contrôlé.
+
+La validation porte exclusivement sur les scénarios explicitement testés ; les limites, prérequis et éléments non testés restent indiqués dans la documentation.
+
+**Redha Ferdi | pinkred**
+<!-- pinkred:signature:end -->
