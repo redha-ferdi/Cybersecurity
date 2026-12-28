@@ -1,5 +1,10 @@
 # Contrôles de sécurité
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Principes de sécurité et défense en profondeur / Security Controls*
+<!-- pinkred:identity:end -->
 
 | Nature | Exemple | Vérification |
 |---|---|---|

@@ -1,5 +1,10 @@
 # Identity and Access Management
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Gouvernance, référentiels et management de la sécurité / CISSP / D05 IAM*
+<!-- pinkred:identity:end -->
 
 **Périmètre :** Cycle de vie des identités, MFA, RBAC, PAM.
 

@@ -1,5 +1,10 @@
 # NIST RMF — SP 800-37 Rev.2
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Gouvernance, référentiels et management de la sécurité / NIST RMF*
+<!-- pinkred:identity:end -->
 
 Processus système à sept étapes. [NIST RMF](https://csrc.nist.gov/projects/risk-management/about-rmf).
 

@@ -1,5 +1,10 @@
 # Haute disponibilité
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Architecture sécurisée et continuité d’activité / High Availability*
+<!-- pinkred:identity:end -->
 
 Identifier tous les SPOF : collecteurs, DNS, certifs, stockage, recherche. Prévoir redondance compatible éditeur et tests de bascule ; HA ne remplace pas sauvegarde ni PRA.
 

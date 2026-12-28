@@ -1,5 +1,10 @@
 # Prepare
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Gouvernance, référentiels et management de la sécurité / NIST RMF / Prepare*
+<!-- pinkred:identity:end -->
 
 **Objectif :** Définir système, mission, parties prenantes et tolérance au risque.
 

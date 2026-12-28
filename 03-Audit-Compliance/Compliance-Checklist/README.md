@@ -1,5 +1,10 @@
 # Checklist pédagogique
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Audit, conformité et contrôle interne / Compliance Checklist*
+<!-- pinkred:identity:end -->
 
 | Critère | Preuve attendue | Statut initial |
 |---|---|---|

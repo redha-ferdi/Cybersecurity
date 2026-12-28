@@ -1,5 +1,10 @@
 # pinkred SOC Dashboard
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Supervision des alertes et pilotage SOC*
+<!-- pinkred:identity:end -->
 
 Ouvrir [dashboard.html](dashboard.html) directement dans un navigateur. Aucun serveur, CDN, tracker ou connexion requis. Filtrer par texte, gravité et source, sélectionner une alerte pour voir les événements, exporter les alertes filtrées en JSON.
 

@@ -1,5 +1,10 @@
 # Opérations SOC
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Organisation SOC, qualification et investigation*
+<!-- pinkred:identity:end -->
 
 [N1](SOC-Level-1/) · [N2](SOC-Level-2/) · [N3](SOC-Level-3/) · [triage](Alert-Triage/) · [investigation](Investigation/) · [hunting](Threat-Hunting/) · [KPI](SOC-Metrics-KPI/).
 

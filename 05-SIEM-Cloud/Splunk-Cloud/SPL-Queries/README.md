@@ -1,5 +1,10 @@
 # Requêtes SPL
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Architecture SIEM cloud et journalisation / Splunk Cloud / SPL Queries*
+<!-- pinkred:identity:end -->
 
 Un fichier par cas. Les requêtes utilisent lab_bucket précalculé pour des fenêtres fixes, indépendamment du choix de bin. Toutes sont des exemples non exécutés ; comparer aux résultats locaux du corpus et vérifier event_id distinct. L’index et le sourcetype sont des noms d’exemple.
 

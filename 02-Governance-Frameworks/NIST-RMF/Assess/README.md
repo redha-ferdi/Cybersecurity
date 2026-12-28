@@ -1,5 +1,10 @@
 # Assess
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Gouvernance, référentiels et management de la sécurité / NIST RMF / Assess*
+<!-- pinkred:identity:end -->
 
 **Objectif :** Évaluer fonctionnement et résultats.
 

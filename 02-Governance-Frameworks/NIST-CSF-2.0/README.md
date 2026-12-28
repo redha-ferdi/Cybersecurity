@@ -1,5 +1,10 @@
 # NIST CSF 2.0
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Gouvernance, référentiels et management de la sécurité / NIST CSF 2.0*
+<!-- pinkred:identity:end -->
 
 Les six fonctions ne constituent pas une séquence rigide ni une grille de certification. [NIST CSF 2.0](https://doi.org/10.6028/NIST.CSWP.29).
 

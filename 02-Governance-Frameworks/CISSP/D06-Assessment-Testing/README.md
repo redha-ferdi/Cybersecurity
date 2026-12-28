@@ -1,5 +1,10 @@
 # Security Assessment and Testing
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Gouvernance, référentiels et management de la sécurité / CISSP / D06 Assessment Testing*
+<!-- pinkred:identity:end -->
 
 **Périmètre :** Tests de contrôles, assurance et revue de couverture.
 

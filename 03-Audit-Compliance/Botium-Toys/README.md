@@ -1,5 +1,11 @@
 # Audit interne — Botium Toys
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Audit, conformité et contrôle interne / Botium Toys*
+<!-- pinkred:identity:end -->
+
 [Rapport PDF](Redha_Ferdi_Audit_Cybersecurite_Botium_Toys.pdf)
 
 Étude de cas pédagogique du programme Google Cybersecurity (Coursera) portant sur une entreprise fictive de vente de jouets. Le rapport présente une revue des contrôles, des écarts et des recommandations priorisées, fondée sur les informations du scénario. Il ne s'agit pas d'une mission d'audit réelle ni d'une attestation de conformité.

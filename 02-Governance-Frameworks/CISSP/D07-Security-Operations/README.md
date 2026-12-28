@@ -1,5 +1,10 @@
 # Security Operations
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Gouvernance, référentiels et management de la sécurité / CISSP / D07 Security Operations*
+<!-- pinkred:identity:end -->
 
 **Périmètre :** Supervision, triage, réponse, continuité.
 

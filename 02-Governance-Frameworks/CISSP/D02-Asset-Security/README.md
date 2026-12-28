@@ -1,5 +1,10 @@
 # Asset Security
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Gouvernance, référentiels et management de la sécurité / CISSP / D02 Asset Security*
+<!-- pinkred:identity:end -->
 
 **Périmètre :** Inventaire, classification, rétention, destruction.
 

@@ -1,5 +1,10 @@
 # Active Directory
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Ingénierie de détection et télémétrie / Active Directory*
+<!-- pinkred:identity:end -->
 
 Surveiller création de compte et appartenance à groupes sensibles ; vérifier les changements approuvés et l’identité initiatrice. Surveiller les contrôleurs et protéger leurs journaux.
 

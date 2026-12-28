@@ -1,5 +1,10 @@
 # Fuite de données
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Gestion d’incidents, playbooks et résilience / Data Breach*
+<!-- pinkred:identity:end -->
 
 Évaluer nature des données, périmètre et preuves ; préserver éléments ; alerter responsable et DPO/équipes juridiques selon contexte ; coordonner confinement et notifications applicables. Aucune notification réelle ici.
 

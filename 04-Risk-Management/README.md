@@ -1,5 +1,10 @@
 # Gestion des risques
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Analyse des risques et traitement*
+<!-- pinkred:identity:end -->
 
 [EBIOS RM](EBIOS-RM/) · [Registre](Risk-Register/) · [Évaluation](Risk-Assessment/) · [Traitement](Risk-Treatment-Plan/).
 

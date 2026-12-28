@@ -1,5 +1,10 @@
 # Mapping UDM
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Architecture SIEM cloud et journalisation / Google Chronicle / UDM*
+<!-- pinkred:identity:end -->
 
 [udm-events.jsonl](udm-events.jsonl) contient des objets UDM candidats, et non le corps complet ImportEvents. Ne pas les envoyer sans validation du schéma, du tenant et de la période. Le format utilise des champs camelCase JSON pour l’API ; les règles YARA-L utilisent des noms snake_case. L’API moderne attend une enveloppe inlineSource.events[].udm. [Documentation](https://docs.cloud.google.com/chronicle/docs/reference/ingestion-methods).
 

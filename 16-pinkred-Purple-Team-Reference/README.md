@@ -1,5 +1,11 @@
 # Contrat de référence Purple Team
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Référentiel transversal Red, Blue et Purple Team*
+<!-- pinkred:identity:end -->
+
 - Source des règles PR : [catalogue](../12-pinkred-SIEM-Simulator/detection-rules/catalog.json).
 - Source des playbooks PB : [catalogue](../09-Incident-Response/Playbooks/catalog.json).
 - Propriétaire du catalogue PUR : [Cybersecurity-Lab](https://github.com/redha-ferdi/Cybersecurity-Lab/tree/main/02-pinkred-Purple-Team). Ne pas dupliquer les exercices ici.

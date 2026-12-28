@@ -1,5 +1,10 @@
 # Modèle de restitution
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Audit, conformité et contrôle interne / Audit Reports*
+<!-- pinkred:identity:end -->
 
 Objectifs, périmètre, méthode, échantillon, constats avec preuve, impacts CIA, correctifs, responsable, date et risque résiduel. Aucun constat non vérifié ne doit être présenté comme avéré.
 

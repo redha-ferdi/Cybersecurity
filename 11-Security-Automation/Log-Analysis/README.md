@@ -1,5 +1,10 @@
 # Analyse de logs
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Automatisation des opérations de sécurité / Log Analysis*
+<!-- pinkred:identity:end -->
 
 Utiliser le moteur commun pour normaliser et grouper les événements. Vérifier timezone, doublons, champs obligatoires et sources avant toute corrélation.
 

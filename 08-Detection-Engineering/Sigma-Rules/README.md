@@ -1,5 +1,10 @@
 # Sigma
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Ingénierie de détection et télémétrie / Sigma Rules*
+<!-- pinkred:identity:end -->
 
 Les fichiers YAML sont des exemples de règles sur le schéma synthétique, à adapter au logsource et backend. Pas de conversion ni exécution Sigma vérifiée.
 

@@ -1,5 +1,10 @@
 # pinkred SIEM Simulator
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Corrélation et validation de signaux synthétiques*
+<!-- pinkred:identity:end -->
 
 Moteur Python local, sans dépendance, sans connexion réseau ni commande de remédiation. Les huit règles analysent un schéma synthétique commun. Les marqueurs review sont préclassés ; ce n’est pas un SIEM d’entreprise.
 

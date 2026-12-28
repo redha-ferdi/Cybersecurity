@@ -1,5 +1,10 @@
 # Ingénierie de détection
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Ingénierie de détection et télémétrie*
+<!-- pinkred:identity:end -->
 
 [MITRE](MITRE-ATTACK/) · [Sigma](Sigma-Rules/) · [Windows](Windows-Events/) · [Linux](Linux-Logs/) · [AD](Active-Directory/) · [Firewall](Firewall-VPN/) · [EDR](EDR-XDR/).
 

@@ -1,5 +1,10 @@
 # Communication and Network Security
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Gouvernance, référentiels et management de la sécurité / CISSP / D04 Network Security*
+<!-- pinkred:identity:end -->
 
 **Périmètre :** Réseaux, segmentation, flux, transport sécurisé.
 

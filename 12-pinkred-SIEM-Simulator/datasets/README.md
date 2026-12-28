@@ -1,5 +1,10 @@
 # Jeu de données commun
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Corrélation et validation de signaux synthétiques / datasets*
+<!-- pinkred:identity:end -->
 
 100 événements synthétiques, 8 familles de détection. Les fichiers CSV et JSONL encodent le même corpus sur la période 2026-12-28 08:00–08:26 UTC. Tous les IP sont documentaires (RFC 5737). Des signaux bénins et une frontière de fenêtre testent les faux positifs. Les signaux review sont des marqueurs de scénario, pas des classifications d’une télémétrie réelle.
 

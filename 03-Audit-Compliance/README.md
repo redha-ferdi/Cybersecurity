@@ -1,5 +1,10 @@
 # Audit et conformité
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Audit, conformité et contrôle interne*
+<!-- pinkred:identity:end -->
 
 [Botium Toys](Botium-Toys/) · [Audit interne](Internal-Security-Audit/) · [Checklist](Compliance-Checklist/) · [Rapports](Audit-Reports/).
 

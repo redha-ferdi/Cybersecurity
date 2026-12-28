@@ -1,5 +1,10 @@
 # CIA — confidentialité, intégrité, disponibilité
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Principes de sécurité et défense en profondeur / CIA Triad*
+<!-- pinkred:identity:end -->
 
 | Objectif | Exemple IT | Vérification |
 |---|---|---|

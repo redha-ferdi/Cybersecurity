@@ -1,5 +1,10 @@
 # Respond (RS)
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Gouvernance, référentiels et management de la sécurité / NIST CSF 2.0 / Respond*
+<!-- pinkred:identity:end -->
 
 **Résultat visé :** Traiter et communiquer les incidents.
 

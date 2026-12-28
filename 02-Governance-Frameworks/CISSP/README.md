@@ -1,5 +1,10 @@
 # CISSP — connaissance et préparation
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Gouvernance, référentiels et management de la sécurité / CISSP*
+<!-- pinkred:identity:end -->
 
 Fiches originales de synthèse selon les huit domaines du programme ISC2 en vigueur fin 2026. Aucune certification détenue n’est revendiquée. [Programme officiel](https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline).
 

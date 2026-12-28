@@ -1,5 +1,10 @@
 # NIST SP 800-53 Rev.5
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Gouvernance, référentiels et management de la sécurité / NIST SP 800 53*
+<!-- pinkred:identity:end -->
 
 Exemples de familles et contrôles, non exhaustifs. [Catalogue officiel](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final).
 

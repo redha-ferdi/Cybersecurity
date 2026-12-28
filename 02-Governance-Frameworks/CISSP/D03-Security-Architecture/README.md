@@ -1,5 +1,10 @@
 # Security Architecture and Engineering
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Gouvernance, référentiels et management de la sécurité / CISSP / D03 Security Architecture*
+<!-- pinkred:identity:end -->
 
 **Périmètre :** Conception sécurisée, chiffrement, résilience.
 

@@ -1,5 +1,10 @@
 # Compte compromis
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Gestion d’incidents, playbooks et résilience / Account Compromise*
+<!-- pinkred:identity:end -->
 
 Vérifier preuves et contexte ; escalader vers IAM et responsable ; examiner sessions et droits ; proposer révocation des sessions et réinitialisation autorisées. Confirmer retour à un fonctionnement attendu.
 

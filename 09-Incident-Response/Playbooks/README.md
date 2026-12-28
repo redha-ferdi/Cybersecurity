@@ -1,5 +1,11 @@
 # Catalogue des playbooks SOC
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Gestion d’incidents, playbooks et résilience / Playbooks*
+<!-- pinkred:identity:end -->
+
 **pinkred Security & SOC Lab — Redha Ferdi · v2.1 · 2026**
 
 Un playbook opérationnel décrit **les actions standardisées, les outils prescrits, les rôles, les décisions et les preuves** face à une catégorie d'incident. Il complète la règle de détection ; il ne remplace ni l'analyse humaine ni l'autorisation de changement.

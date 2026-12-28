@@ -1,5 +1,10 @@
 # Implement
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Gouvernance, référentiels et management de la sécurité / NIST RMF / Implement*
+<!-- pinkred:identity:end -->
 
 **Objectif :** Documenter les contrôles effectivement déployés.
 

@@ -1,5 +1,10 @@
 # Authorize
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Gouvernance, référentiels et management de la sécurité / NIST RMF / Authorize*
+<!-- pinkred:identity:end -->
 
 **Objectif :** Soumettre les risques résiduels à une autorité de décision.
 

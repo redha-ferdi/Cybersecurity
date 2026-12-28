@@ -1,5 +1,10 @@
 # SIEM Cloud
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Architecture SIEM cloud et journalisation*
+<!-- pinkred:identity:end -->
 
 [Splunk Cloud](Splunk-Cloud/) · [Google Security Operations (Chronicle)](Google-Chronicle/). Deux plateformes alternatives, pas des services déjà provisionnés.
 

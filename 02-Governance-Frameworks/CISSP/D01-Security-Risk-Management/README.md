@@ -1,5 +1,10 @@
 # Security and Risk Management
 
+<!-- pinkred:identity:start -->
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+*RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Gouvernance, référentiels et management de la sécurité / CISSP / D01 Security Risk Management*
+<!-- pinkred:identity:end -->
 
 **Périmètre :** Risque métier, politique, BIA, obligations, éthique.
 
