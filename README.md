@@ -1,10 +1,8 @@
 # pinkred Cybersecurity — Governance, Architecture & Reference Controls V2.2
 
-<!-- pinkred:identity:start -->
 **pinkred Security & SOC Lab — Redha Ferdi**
 
 *RSSI · Gouvernance cyber, architecture de sécurité & SIEM*
-<!-- pinkred:identity:end -->
 
 ![Emblème pinkred](assets/pinkred.webp)
 
@@ -223,19 +221,15 @@ Cybersecurity/
 + .github/workflows/tests.yml
 ```
 
-[Inventaire fichiers](TREE.md) · [Guide de migration V1](MIGRATION.md) · [Mise à jour V2.1](UPDATE-V2.1.md).
+[Inventaire fichiers](TREE.md) · [Évolutions V2](MIGRATION.md) · [Notes de version V2.1](UPDATE-V2.1.md).
 
 ## Confidentialité et transparence
-Les données et audits sont des exercices fictifs, sans accès à un SI réel. Validation nécessaire avant tout usage opérationnel. CISSP est étudié, pas revendiqué comme certification. Aucun droit de rediffusion particulier n’est déclaré pour les travaux ; conserver les mentions tierces et choisir une licence si souhaité. La présence d'un dossier ou d'une correspondance ne démontre ni certification ni conformité.
+Les données et audits sont des exercices fictifs, sans accès à un SI réel. Validation nécessaire avant tout usage opérationnel. CISSP est étudié, pas revendiqué comme certification. Aucune licence open source n'est explicitement accordée ; les mentions tierces restent applicables. La présence d'un dossier ou d'une correspondance ne démontre ni certification ni conformité.
 
 Brand: **pinkred** · Redha Ferdi · [GitHub](https://github.com/redha-ferdi) · [Portfolio](https://redha-ferdi.github.io)
 
-<!-- pinkred:signature:start -->
-Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue. Les scénarios sont documentés et validés dans un environnement de laboratoire contrôlé.
-
-La validation porte exclusivement sur les scénarios explicitement testés ; les limites, prérequis et éléments non testés restent indiqués dans la documentation.
+Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue.
 
 **Redha Ferdi — Infrastructure & Operations / IT Architecture / Cybersecurity**
 
 **Redha Ferdi | pinkred**
-<!-- pinkred:signature:end -->

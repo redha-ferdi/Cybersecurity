@@ -1,10 +1,8 @@
 # pinkred SOC Dashboard
 
-<!-- pinkred:identity:start -->
 **pinkred Security & SOC Lab — Redha Ferdi**
 
 *RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Supervision des alertes et pilotage SOC*
-<!-- pinkred:identity:end -->
 
 Ouvrir [dashboard.html](dashboard.html) directement dans un navigateur. Aucun serveur, CDN, tracker ou connexion requis. Filtrer par texte, gravité et source, sélectionner une alerte pour voir les événements, exporter les alertes filtrées en JSON.
 
@@ -19,10 +17,4 @@ Le tableau se base sur le rapport produit par le simulateur, sans métriques SLA
 
 [Catalogue des playbooks pour traiter les alertes](../09-Incident-Response/Playbooks/README.md)
 
-<!-- pinkred:signature:start -->
-Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue. Les scénarios sont documentés et validés dans un environnement de laboratoire contrôlé.
-
-La validation porte exclusivement sur les scénarios explicitement testés ; les limites, prérequis et éléments non testés restent indiqués dans la documentation.
-
 **Redha Ferdi | pinkred**
-<!-- pinkred:signature:end -->

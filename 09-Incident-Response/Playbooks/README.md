@@ -1,10 +1,8 @@
 # Catalogue des playbooks SOC
 
-<!-- pinkred:identity:start -->
 **pinkred Security & SOC Lab — Redha Ferdi**
 
 *RSSI · Gouvernance cyber, architecture de sécurité & SIEM — Gestion d’incidents, playbooks et résilience / Playbooks*
-<!-- pinkred:identity:end -->
 
 **pinkred Security & SOC Lab — Redha Ferdi · v2.1 · 2026**
 
@@ -61,10 +59,4 @@ Le NIST SP 800-61 Rev. 3 est articulé avec le NIST CSF 2.0 : Govern, Identify e
 
 [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) (avril 2025). Les procédures sont originales et doivent être validées, adaptées et exercées avant emploi réel. Les 8 signaux du corpus sont couverts ; les 7 autres scénarios sont des exercices sur table. Aucune action automatique.
 
-<!-- pinkred:signature:start -->
-Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue. Les scénarios sont documentés et validés dans un environnement de laboratoire contrôlé.
-
-La validation porte exclusivement sur les scénarios explicitement testés ; les limites, prérequis et éléments non testés restent indiqués dans la documentation.
-
 **Redha Ferdi | pinkred**
-<!-- pinkred:signature:end -->
