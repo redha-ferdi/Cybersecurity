@@ -8,6 +8,32 @@
 
 **Redha Ferdi · Infrastructure IT · Cybersecurity · SOC · Governance**
 
+## Cycle de traitement d'un incident
+Voici le lien opérationnel entre le SIEM, le SOC, les playbooks et la gouvernance RSSI !
+
+| Phase | Étape | Actions opérationnelles | Outils et livrables |
+|:---:|---|---|---|
+| ⚪ **01** | **Préparation** | Définir les procédures, les responsabilités et l'escalade | Playbooks, PSSI, RACI |
+| 🔵 **02** | **Détection et analyse** | Qualifier les alertes et déterminer leur impact | SIEM, EDR, logs |
+| 🟠 **03** | **Confinement** | Isoler les systèmes compromis et limiter la propagation | EDR, firewall, NAC |
+| 🔴 **04** | **Éradication** | Éliminer la menace et corriger les vulnérabilités | EDR, antivirus, patch management |
+| 🟢 **05** | **Récupération** | Restaurer les systèmes et vérifier les services | Backup, PRA, supervision |
+| 🟣 **06** | **Post-incident** | Documenter l'incident et améliorer les procédures | RETEX, rapports, KPI |
+
+## Rôle/Différence des composants de cybersécurité
+
+| Composant | Rôle opérationnel | Finalité |
+|---|---|---|
+| 🔵 **SIEM** | Collecter, corréler, détecter et alerter | Détection |
+| 🛡️ **SOC** | Qualifier, investiguer et traiter | Surveillance et défense |
+| 📋 **Playbook** | Standardiser la réponse opérationnelle | Gestion des incidents |
+| ⚙️ **SOAR** | Orchestrer et automatiser les actions | Efficacité opérationnelle |
+| 👤 **RSSI** | Piloter les risques et les décisions | Gouvernance |
+| 🔄 **RETEX** | Améliorer continuellement les dispositifs | Maturité cyber |
+
+**pinkred Security & SOC Lab — Redha Ferdi**
+
+
 Référentiel de sécurité et démonstrateur défensif reproductible sur données synthétiques. Les travaux V1 sont migrés et conservés. Les exemples éditeurs ne constituent pas des installations effectives.
 
 ## Périmètre et écosystème pinkred
